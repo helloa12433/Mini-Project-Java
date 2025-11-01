@@ -154,7 +154,7 @@ Enter your choice:
 ## 👨‍💻 Author
 
 Nimbus Submission by
-Harsh Kumar
-23BCS13912
+Pankaj Kumar
+23BCS12433
 3rd Year CSE Student
 Submitted for: *Mini Project: Online Student Management System*
